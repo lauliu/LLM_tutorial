@@ -1,0 +1,10 @@
+[project]
+name = "text-process"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.1",
+    "tiktoken>=0.13.0",
+    "torch>=2.13.0",
+]
